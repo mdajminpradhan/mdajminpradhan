@@ -14,7 +14,7 @@
 
 I build payment systems — and more often, I fix the ones that broke quietly.
 
-Five years on Stripe, Connect and billing infrastructure for marketplaces, SaaS and fintech products.
+7+ years of experience and 5 years on Stripe, Connect and billing infrastructure for marketplaces, SaaS and fintech products.
 
 <br />
 
