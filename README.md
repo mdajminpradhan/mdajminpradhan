@@ -1,41 +1,58 @@
+<img src="https://raw.githubusercontent.com/mdajminpradhan/mdajminpradhan/main/mypic.jpeg" align="right" width="190" alt="Ajmin Pradhan" />
 
-<img src="https://github.com/mdajminpradhan/mdajminpradhan/blob/main/Ajmin%20Pradhan%20-%20Programmer%2C%20Dreamer%20Friend.png" alt="ajmin pradhan" />
+## Ajmin Pradhan
 
-<h1 align="center">Hi 👋, I'm Ajmin Pradhan</h1>
-<h3 align="center">A passionate full-stack JavaScript developer</h3>
-<p align="center">Web, Android, iOS and Desktop</p>
+I build payment systems — and more often, I fix the ones that broke quietly.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mdajminpradhan&label=Profile%20views&color=0e75b6&style=flat" alt="mdajminpradhan" /> </p>
+Five years on Stripe, Connect and billing infrastructure for marketplaces, SaaS and fintech
+products. Top Rated on Upwork, 100% job success, 26 projects delivered.
 
-<p align="left"> <a href="https://twitter.com/imajminpradhan" target="blank"><img src="https://img.shields.io/twitter/follow/imajminpradhan?logo=twitter&style=for-the-badge" alt="imajminpradhan" /></a> </p>
+**[letpeoplepay.com](https://letpeoplepay.com)**
 
-- 🔭 I’m currently working on **A MERN project**
+<br clear="right" />
 
-- 🌱 I’m currently learning **AWS Cloud**
+---
 
-- 👨‍💻 All of my projects are available at [https://ajmin.vercel.app](https://ajmin.vercel.app)
+### What I work on
 
-- 💬 Ask me about **Node, Express, NEXT.js, React Native, MongoDB, Postgres, TailwindCSS**
+- **Stripe Connect marketplaces** — onboarding, KYC states, split payments, application fees, payouts
+- **Subscription billing** — trials, proration, dunning, access control that stays in sync with Stripe
+- **Webhooks** — signature verification on the raw body, idempotent handlers, event replay
+- **Usage-based billing** — metering, credit packs, deduction that doesn't charge for failed work
+- **Bank data** — Plaid connections, transaction sync, balance reconciliation
+- **Payment rescue** — taking over half-built integrations and finding what's silently failing
 
-- 📫 How to reach me **md.ajminpradhan@outlook.com**
+I don't use payment plugins. Plugins give you the 80% that works until it doesn't, and then
+you're debugging someone else's abstraction on a charge that already took money.
 
-- 📄 Know about my experiences [LinkedIn](http://linkedin.com/in/imajminpradhan)
+### Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/twitter.svg" alt="imajminpradhan" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/linked-in-alt.svg" alt="imajminpradhan" height="30" width="40" /></a>
-<a href="https://fb.com/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/facebook.svg" alt="imajminpradhan" height="30" width="40" /></a>
-<a href="https://instagram.com/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/instagram.svg" alt="imajminpradhan" height="30" width="40" /></a>
-<a href="https://dribbble.com/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/dribbble.svg" alt="imajminpradhan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/imajminpradhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/neutral-icons/src/images/icons/Social/youtube.svg" alt="imajminpradhan" height="30" width="40" /></a>
-</p>
+`TypeScript` `Node` `Next.js` `NestJS` `React Native (Expo)` `Supabase` `PostgreSQL` `MongoDB`
 
-<h3 align="left">Things I have under my belt -</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+`Stripe` `Stripe Connect` `GoCardless` `Plaid` `Apple Pay`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mdajminpradhan&show_icons=true&locale=en&layout=compact" alt="mdajminpradhan" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mdajminpradhan&show_icons=true&locale=en" alt="mdajminpradhan" /></p>
+### Selected work
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mdajminpradhan&" alt="mdajminpradhan" /></p>
+**[Trebuchet Vector](https://app.trebuchetsolutions.com)** — financial intelligence platform.
+Next.js and Supabase, with Android and iOS apps on the same backend. Plaid bank sync,
+transaction normalization, a rules engine, background jobs, Stripe and Apple Pay.
+
+**[Networkio](https://www.networkio.io)** — payment integration inside a heavily modular
+codebase. The hardest integration I've done, and not because of Stripe.
+
+**[Fleysher Law](https://fleysherlaw.com)** — custom WordPress plugin routing form
+submissions through an API for document processing.
+
+---
+
+### I also write it down
+
+I make videos about payment integrations at **[@letswrite_code](https://youtube.com/@letswrite_code)** —
+Stripe Checkout, Connect, webhooks, and the failure modes nobody documents until they cost someone money.
+
+---
+
+Open to payment integration work.
+[letpeoplepay.com](https://letpeoplepay.com) · md.ajminpradhan@outlook.com
