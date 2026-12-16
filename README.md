@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://letpeoplepay.com" target="_blank"><img src="https://img.shields.io/badge/letpeoplepay.com-111317?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Top%20Rated%20on%20Upwork-111317?style=flat-square&logo=upwork&logoColor=6FDA44" />
-  <img src="https://img.shields.io/badge/100%25%20Job%20Success-111317?style=flat-square" />
-  <img src="https://img.shields.io/badge/26%20projects%20delivered-111317?style=flat-square" />
+  <a href="https://www.upwork.com/freelancers/~017f826005ba594bce" target="_blank"><img src="https://img.shields.io/badge/Top%20Rated%20on%20Upwork-111317?style=flat-square&logo=upwork&logoColor=6FDA44" /></a>
+  <a href="https://www.upwork.com/freelancers/~017f826005ba594bce" target="_blank"><img src="https://img.shields.io/badge/100%25%20Job%20Success-111317?style=flat-square" /></a>
+  <a href="https://www.upwork.com/freelancers/~017f826005ba594bce" target="_blank"><img src="https://img.shields.io/badge/26%20projects%20delivered-111317?style=flat-square" /></a>
   <a href="https://youtube.com/@letswrite_code" target="_blank"><img src="https://img.shields.io/badge/@letswrite__code-111317?style=flat-square&logo=youtube&logoColor=FF0000" /></a>
 </p>
 
