@@ -20,14 +20,32 @@ Five years on Stripe, Connect and billing infrastructure for marketplaces, SaaS 
 
 ## ⚡ What I work on
 
-| | |
-|---|---|
-| 🔀 **Stripe Connect marketplaces** | Onboarding, KYC states, split payments, application fees, payouts |
-| 🔁 **Subscription billing** | Trials, proration, dunning, access control that stays in sync with Stripe |
-| 🪝 **Webhooks** | Signature verification on the raw body, idempotent handlers, event replay |
-| 📊 **Usage-based billing** | Metering, credit packs, deduction that doesn't charge for failed work |
-| 🏦 **Bank data** | Plaid connections, transaction sync, balance reconciliation |
-| 🚑 **Payment rescue** | Taking over half-built integrations and finding what's silently failing |
+<table>
+<tr>
+  <td>🔀 <b>Stripe Connect marketplaces</b></td>
+  <td>Onboarding, KYC states, split payments, application fees, payouts</td>
+</tr>
+<tr>
+  <td>🔁 <b>Subscription billing</b></td>
+  <td>Trials, proration, dunning, access control that stays in sync with Stripe</td>
+</tr>
+<tr>
+  <td>🪝 <b>Webhooks</b></td>
+  <td>Signature verification on the raw body, idempotent handlers, event replay</td>
+</tr>
+<tr>
+  <td>📊 <b>Usage-based billing</b></td>
+  <td>Metering, credit packs, deduction that doesn't charge for failed work</td>
+</tr>
+<tr>
+  <td>🏦 <b>Bank data</b></td>
+  <td>Plaid connections, transaction sync, balance reconciliation</td>
+</tr>
+<tr>
+  <td>🚑 <b>Payment rescue</b></td>
+  <td>Taking over half-built integrations and finding what's silently failing</td>
+</tr>
+</table>
 
 > 🔌 I don't use payment plugins. Plugins give you the 80% that works until it doesn't,
 > and then you're debugging someone else's abstraction on a charge that already took money.
@@ -56,7 +74,7 @@ Five years on Stripe, Connect and billing infrastructure for marketplaces, SaaS 
 
 <br />
 
-## 📂 Selected work
+## 🪴 Selected work
 
 **<a href="https://app.trebuchetsolutions.com" target="_blank">Trebuchet Vector</a>**
 Financial intelligence platform. Next.js and Supabase, with Android and iOS apps on the same
