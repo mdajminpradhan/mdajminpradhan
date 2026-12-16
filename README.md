@@ -3,38 +3,38 @@
 </p>
 
 <p align="center">
-  <a href="https://letpeoplepay.com"><img src="https://img.shields.io/badge/letpeoplepay.com-111317?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://letpeoplepay.com" target="_blank"><img src="https://img.shields.io/badge/letpeoplepay.com-111317?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Top%20Rated%20on%20Upwork-111317?style=flat-square&logo=upwork&logoColor=6FDA44" />
   <img src="https://img.shields.io/badge/100%25%20Job%20Success-111317?style=flat-square" />
   <img src="https://img.shields.io/badge/26%20projects%20delivered-111317?style=flat-square" />
-  <a href="https://youtube.com/@letswrite_code"><img src="https://img.shields.io/badge/@letswrite__code-111317?style=flat-square&logo=youtube&logoColor=FF0000" /></a>
+  <a href="https://youtube.com/@letswrite_code" target="_blank"><img src="https://img.shields.io/badge/@letswrite__code-111317?style=flat-square&logo=youtube&logoColor=FF0000" /></a>
 </p>
 
 <br />
 
 I build payment systems — and more often, I fix the ones that broke quietly.
 
-7+ years of experience and 5 years on Stripe, Connect and billing infrastructure for marketplaces, SaaS and fintech products.
+Five years on Stripe, Connect and billing infrastructure for marketplaces, SaaS and fintech products.
 
 <br />
 
-## What I work on
+## ⚡ What I work on
 
 | | |
 |---|---|
-| **Stripe Connect marketplaces** | Onboarding, KYC states, split payments, application fees, payouts |
-| **Subscription billing** | Trials, proration, dunning, access control that stays in sync with Stripe |
-| **Webhooks** | Signature verification on the raw body, idempotent handlers, event replay |
-| **Usage-based billing** | Metering, credit packs, deduction that doesn't charge for failed work |
-| **Bank data** | Plaid connections, transaction sync, balance reconciliation |
-| **Payment rescue** | Taking over half-built integrations and finding what's silently failing |
+| 🔀 **Stripe Connect marketplaces** | Onboarding, KYC states, split payments, application fees, payouts |
+| 🔁 **Subscription billing** | Trials, proration, dunning, access control that stays in sync with Stripe |
+| 🪝 **Webhooks** | Signature verification on the raw body, idempotent handlers, event replay |
+| 📊 **Usage-based billing** | Metering, credit packs, deduction that doesn't charge for failed work |
+| 🏦 **Bank data** | Plaid connections, transaction sync, balance reconciliation |
+| 🚑 **Payment rescue** | Taking over half-built integrations and finding what's silently failing |
 
-> I don't use payment plugins. Plugins give you the 80% that works until it doesn't,
+> 🔌 I don't use payment plugins. Plugins give you the 80% that works until it doesn't,
 > and then you're debugging someone else's abstraction on a charge that already took money.
 
 <br />
 
-## Stack
+## 🛠 Stack
 
 <p>
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
@@ -56,25 +56,25 @@ I build payment systems — and more often, I fix the ones that broke quietly.
 
 <br />
 
-## Selected work
+## 📂 Selected work
 
-**[Trebuchet Vector](https://app.trebuchetsolutions.com)**
+**<a href="https://app.trebuchetsolutions.com" target="_blank">Trebuchet Vector</a>**
 Financial intelligence platform. Next.js and Supabase, with Android and iOS apps on the same
 backend. Plaid bank sync, transaction normalization, a rules engine, background jobs, Stripe
 and Apple Pay.
 
-**[Networkio](https://www.networkio.io)**
+**<a href="https://www.networkio.io" target="_blank">Networkio</a>**
 Payment integration inside a heavily modular codebase. The hardest integration I've done,
 and not because of Stripe.
 
-**[Fleysher Law](https://fleysherlaw.com)**
+**<a href="https://fleysherlaw.com" target="_blank">Fleysher Law</a>**
 Custom WordPress plugin routing form submissions through an API for document processing.
 
 <br />
 
-## I also write it down
+## 🎥 I also write it down
 
-Videos on payment integrations at **[@letswrite_code](https://youtube.com/@letswrite_code)** —
+Videos on payment integrations at **<a href="https://youtube.com/@letswrite_code" target="_blank">@letswrite_code</a>** —
 Stripe Checkout, Connect, webhooks, and the failure modes nobody documents until they cost
 someone money.
 
@@ -83,7 +83,7 @@ someone money.
 ---
 
 <p align="center">
-  Open for payment integration work ·
-  <a href="https://letpeoplepay.com">letpeoplepay.com</a> ·
+  📬 Open for payment integration work ·
+  <a href="https://letpeoplepay.com" target="_blank">letpeoplepay.com</a> ·
   md.ajminpradhan@outlook.com
 </p>
